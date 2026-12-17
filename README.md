@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0969DA&center=true&vCenter=true&width=435&lines=Hi%2C+I%27m+Abhi+Yadav+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Aspiring+Software+Developer;Building+HackathonRivals+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0969DA&center=true&vCenter=true&width=435&lines=Hi%2C+I%27m+Abhi+Yadav+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Full+Stack+Web+Developer;Building+HackathonRivals+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=abhiyadavj2006-del&color=00D4FF&style=flat-square" alt="Profile views" />
 <a href="https://www.linkedin.com/in/abhi-yadav-a926b9426/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -27,7 +27,7 @@
    ╚═╝   ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝  ╚═══╝
 ```
 
-💻 **Computer Science & Engineering student | Aspiring Software Developer**
+💻 **Full Stack Web Developer | Building HackathonRivals (hackathonrivals.in) | BTech CSE, Lucknow | Python • JavaScript • Google Cloud**
 
 ---
 
@@ -60,6 +60,8 @@
 ### 🤝 Connect with me
 
 - [LinkedIn](https://www.linkedin.com/in/abhi-yadav-a926b9426/)
+-  [HackathonRivals](https://hackathonrivals.in)
+ - [DSA POTD streak repo (dsa-potd)](https://github.com/abhiyadavj2006-del/dsa-potd)
 
 ---
 
