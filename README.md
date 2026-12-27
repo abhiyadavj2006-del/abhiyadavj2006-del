@@ -39,7 +39,7 @@
 
 | Project | What it is | Live |
 |---|---|---|
-| [HackathonRivals](https://github.com/abhiyadavj2006-del/Hackathonrivals) | India's National Hackathon Arena — 58 problem statements, 9 themes, team registrations, quizzes & leaderboards | [hackathonrivals.in](https://hackathonrivals.in) |
+| [HackathonRivals](https://hackathonrivals.in) | India's National Hackathon Arena — 58 problem statements, 9 themes, team registrations, quizzes & leaderboards | [hackathonrivals.in](https://hackathonrivals.in) |
 | [SarkariSaathi](https://github.com/abhiyadavj2006-del/sarkarisaathi) | Hindi-first government scheme eligibility checker — Rack It Up 2026 finalist project | [Live demo](https://abhiyadavj2006-del.github.io/sarkarisaathi/) |
 | [DermSaathi](https://github.com/abhiyadavj2006-del/dermsaathi) | Hindi-first skin-health companion for rural India | [Live demo](https://dermsaathi.vercel.app) |
 | [ErrorSaathi](https://github.com/abhiyadavj2006-del/errorsaathi) | Coding errors explained simply in Hindi, Hinglish or English — BuildSetu 2026 | [Live demo](https://abhiyadavj2006-del.github.io/errorsaathi/) |
